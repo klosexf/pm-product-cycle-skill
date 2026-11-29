@@ -21,14 +21,14 @@
 **在对话里安装。** 将下面这句话发给 Codex 即可。
 
 ```text
-$skill-installer 请从 https://github.com/klosexf/pm-product-cycle 安装这个 Skill。SKILL.md 在仓库根目录，安装名用 pm-product-cycle。
+$skill-installer 请从 https://github.com/klosexf/pm-product-cycle-skill 安装这个 Skill。SKILL.md 在仓库根目录，安装名用 pm-product-cycle。
 ```
 
 **也可以用终端安装。** 在装有 Git 的 macOS 或 Linux 上，可将仓库克隆到 Codex 默认的用户级 Skill 目录。
 
 ```sh
 mkdir -p ~/.codex/skills
-git clone https://github.com/klosexf/pm-product-cycle.git ~/.codex/skills/pm-product-cycle
+git clone https://github.com/klosexf/pm-product-cycle-skill.git ~/.codex/skills/pm-product-cycle
 ```
 
 两种方式任选一种。安装后在 Codex 新对话里输入 `$pm-product-cycle`，接着写你的任务。
